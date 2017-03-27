@@ -8,7 +8,7 @@
 
 3.) What are the primitive data types supported by Java? What is "Autoboxing and Unboxing"?
 
-**Answer:** The primitive data types are the ordinary data that the program provide for user for example int, double, float, char, etc. Autoboxing is an automate change the primitive data types. For example the data to use with List will be an object only but we have "1", and "1" is a primitive so, if we want to add "1" to the list we have to change from primitive to object before we add "1" to the list,But Autoboxing we no need to do like this we use list.add(1) the java will auto change to object. Unboxing is when we called data from list, the data will change back to the original type for example we called "1" from list and "1" that we got is not an object but is a primitive types.
+**Answer:** _The primitive data types are the ordinary data that the program provide for user for example int, double, float, char, etc. Autoboxing is an automate change the primitive data types. For example the data to use with List will be an object only but we have "1", and "1" is a primitive so, if we want to add "1" to the list we have to change from primitive to object before we add "1" to the list,But Autoboxing we no need to do like this we use list.add(1) the java will auto change to object. Unboxing is when we called data from list, the data will change back to the original type for example we called "1" from list and "1" that we got is not an object but is a primitive types._
 
 
 4.) What does the "static" keyword as seen in "public static void main(String[] args)" mean?
