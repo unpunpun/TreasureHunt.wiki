@@ -1,6 +1,8 @@
-1.) Why is Java called the "Platform Independent Programming Language"?
+**1.) Why is Java called the "Platform Independent Programming Language"?**
 
-**Answer:** _Java called the "Platform Independent Programming Language" because Java have a virtual machine in each os. When you write java code this virtual machine will make the program can run java in every platform. You do not need to edit anything._
+**Answer:**
+***
+ _Java called the "Platform Independent Programming Language" because Java have a virtual machine in each os. When you write java code this virtual machine will make the program can run java in every platform. You do not need to edit anything._
 
 2.) What is the difference between JDK and JRE?
 
