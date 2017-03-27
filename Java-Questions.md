@@ -8,12 +8,12 @@
 
 **3.) What are the primitive data types supported by Java? What is "Autoboxing and Unboxing"?**
 
-**Answer:** _The primitive data types are the ordinary data that the program provide for user for example int, double, float, char, etc. Autoboxing is an automate change the primitive data types. For example the data to use with List will be an object only but we have "1", and "1" is a primitive so, if we want to add "1" to the list we have to change from primitive to object before we add "1" to the list,But Autoboxing we no need to do like this we use list.add(1) the java will auto change to object. Unboxing is when we called data from list, the data will change back to the original type for example we called "1" from list and "1" that we got is not an object but is a primitive types._
+**Answer:** _The primitive data types are the ordinary data that the program provide for user for example int, double, float, char, etc. "Autoboxing" is an automate change the primitive data types. For example the data to use with List will be an object only but we have "1", and "1" is a primitive so, if we want to add "1" to the list we have to change from primitive to object before we add "1" to the list,But Autoboxing we no need to do like this we use list.add(1) the java will auto change to object. "Unboxing" is when we called data from list, the data will change back to the original type for example we called "1" from list and "1" that we got is not an object but is a primitive types._
 
 
 **4.) What does the "static" keyword as seen in "public static void main(String[] args)" mean?**
 
-**Answer:** _The static keyword is the method in the class, after we compile the class we can called it and used is and no need to build any object._  
+**Answer:** _The "static" keyword is the method in the class, after we compile the class we can called it and used is and no need to build any object._  
 
 **5.) Why can't you access "non-static variables" in the "static" context?**
 
@@ -33,10 +33,16 @@
 
 **9.) What is the difference between the "String","StringBuilder", and "StrigBuffer" classes?**
 
-**Answer:** _The String is immutable. We cannot edit data. But, StringBuilder and StringBuffer are mutable that's mean we can edit the data.There is similar method. Java work as thread they separate the process to work but a bit difference between StringBuilder and StringBuffer. The StringBuffer have the thread safe to prevent when the process work duplicate for example thread A are working thread B cannot interrupt.Advantage is we will get the reliable data. Disadvantage is the process work slowly. The StringBuilder no safe thread, thread A and thread B can work at the same time. Advantage is work process will fast. Disadvantage is sometime will get the wrong data. _
+**Answer:** _The "String" is immutable. We cannot edit data. But, StringBuilder and StringBuffer are mutable that's mean we can edit the data.There is similar method. Java work as thread they separate the process to work but a bit difference between StringBuilder and StringBuffer. The "StringBuffer" have the thread safe to prevent when the process work duplicate for example thread A are working thread B cannot interrupt.Advantage is we will get the reliable data. Disadvantage is the process work slowly. The "StringBuilder" no safe thread, thread A and thread B can work at the same time. Advantage is work process will fast. Disadvantage is sometime will get the wrong data._
 
 **10.) What is the difference between the "final" keyword and the "finally" keyword?**
 
+**Answer:** _The "final" if used in variable it's will constant. If used in method, we cannot override. The "finally" used for try, catch that's mean every time we work done we have to do the finally to find an error or exceptions._
+
 **11.) What are Java's "enum" classes?**
 
+**Answer:** _"enum" is the variable to keep the data as a set. In a set have a group of element for example a group of color red = 1, blue = 2, green = 3, etc._
+
 **12.) What are the basic "interfaces" of the Java Collections Framework(JCF)?**
+
+**Answer:** _The basic interface is a method that another class can implement for example add, remove, isEmpty, contain, etc._
